@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clean My Speaker: A Complete Guide to Safe Speaker Cleaning</title>
+<meta name="description" content="Clean my speaker safely with this step-by-step guide for phones, Bluetooth speakers, laptops and TVs. Learn the best tools, mistakes to avoid and FAQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12183A;--ink2:#1D2557;--violet:#5B4BFF;--amber:#FFB020;--mist:#F5F6FB;--line:#E3E6F3;--text:#3A4160;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--text);background:var(--white);line-height:1.75;font-size:17px}
+h1,h2,h3{font-family:Sora,sans-serif;color:var(--ink);line-height:1.2}
+a{color:var(--violet);font-weight:600;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 28px}
+.read{max-width:820px;margin:0 auto}
+/* header */
+header{background:var(--ink);position:sticky;top:0;z-index:20}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px;white-space:nowrap}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px Sora,sans-serif;color:#fff;text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--violet);display:grid;place-items:center}
+nav{display:flex;gap:26px;align-items:center;overflow-x:auto}
+nav a{color:#C9CEF2;font-size:15px;font-weight:500;text-decoration:none}
+nav a:hover{color:#fff}
+nav .cta{background:var(--amber);color:var(--ink);padding:9px 18px;border-radius:999px;font-weight:700}
+/* hero */
+.hero{background:linear-gradient(135deg,var(--ink) 0%,var(--ink2) 60%,#2E2A8F 100%);color:#D6DAF7;padding:96px 0 110px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:460px;height:460px;border-radius:50%;border:60px solid rgba(91,75,255,.25);box-shadow:0 0 0 70px rgba(91,75,255,.1)}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{color:#fff;font-size:clamp(34px,5.4vw,62px);font-weight:800;max-width:860px;margin-bottom:26px}
+.hero p{font-size:19px;max-width:760px;margin-bottom:16px}
+.hero p a{color:var(--amber)}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-block;padding:14px 28px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.b1{background:var(--amber);color:var(--ink)}
+.b2{border:2px solid rgba(255,255,255,.35);color:#fff}
+.stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:54px;padding-top:30px;border-top:1px solid rgba(255,255,255,.18)}
+.stats b{display:block;font:700 22px Sora,sans-serif;color:#fff}
+.stats span{font-size:14px}
+/* sections */
+section{padding:84px 0}
+section.alt{background:var(--mist)}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:700;margin-bottom:22px}
+h3{font-size:21px;margin-bottom:10px}
+p{margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-top:36px}
+.card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--violet);border-radius:14px;padding:28px}
+.card:nth-child(even){border-left-color:var(--amber)}
+.card p{margin:0}
+.dev{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:24px;margin-top:36px}
+.dev .card{border-left:0;border-top:5px solid var(--violet)}
+.tips{list-style:none;margin-top:28px}
+.tips li{padding:18px 22px;background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px}
+.tips strong{color:var(--ink)}
+.tbl{overflow-x:auto;margin-top:30px;border-radius:14px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:620px}
+th{background:var(--ink);color:#fff;text-align:left;padding:15px 20px;font:600 15px Sora,sans-serif}
+td{padding:14px 20px;border-top:1px solid var(--line);font-size:16px}
+tr:nth-child(even) td{background:var(--mist)}
+td:first-child{font-weight:600;color:var(--ink)}
+.callout{background:var(--ink);color:#D6DAF7;border-radius:18px;padding:40px;margin-top:36px}
+.callout h3{color:#fff}
+.callout p{margin:0}
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px}
+summary{cursor:pointer;padding:20px 24px;font:600 17px Sora,sans-serif;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--violet);font-size:24px;line-height:1}
+details[open] summary:after{content:"–"}
+details[open]{border-color:var(--violet)}
+details p{padding:0 24px 22px;margin:0}
+.end{background:linear-gradient(135deg,var(--violet),#3B2FC9);color:#fff;text-align:center}
+.end h2{color:#fff}
+.end p{max-width:680px;margin:0 auto 26px;color:#E5E3FF}
+/* footer */
+footer{background:var(--ink);color:#AEB4DD;padding:60px 0 28px}
+.ft{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.14)}
+.ft p{max-width:380px;margin-top:14px;font-size:15px}
+.soc{display:flex;gap:12px;margin-top:6px}
+.soc a{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;transition:.2s}
+.soc a:hover{background:var(--amber)}
+.soc svg{width:20px;height:20px;fill:#fff}
+.soc a:hover svg{fill:var(--ink)}
+.ft h4{color:#fff;font:700 16px Sora,sans-serif;margin-bottom:14px}
+.copy{text-align:center;font-size:14px;padding-top:24px}
+@media(max-width:760px){nav a:not(.cta){display:none}.hero{padding:64px 0 76px}section{padding:60px 0}.callout{padding:28px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap bar">
+<a class="logo" href="#top"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></i>Fix My Speakers</a>
+<nav><a href="#signs">Warning Signs</a><a href="#steps">Cleaning Steps</a><a href="#devices">Device Guides</a><a href="#faq">FAQs</a><a class="cta" href="#table">Best Tools</a></nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<h1>Clean My Speaker: A Complete Guide to Safe Speaker Cleaning</h1>
+<p>Speakers are an essential part of modern devices, including smartphones, laptops, tablets, televisions, Bluetooth speakers, and home audio systems. They allow us to enjoy music, watch videos, attend online meetings, and communicate with others. However, speakers can gradually collect dust, dirt, lint, and other particles that affect their sound quality. If you have noticed muffled audio, reduced volume, or unclear sound, you may be wondering how to clean your speaker safely.</p>
+<p>Searching for “<a href="https://fixmyspeakertest.com/">clean my speaker</a>” is often the first step toward solving these problems. Fortunately, many speakers can be cleaned at home with simple tools and careful techniques. The important thing is to use the correct cleaning method for your device. Applying too much pressure, using liquid cleaners, or inserting sharp objects into speaker openings can cause permanent damage.</p>
+<p>This complete guide explains how to clean different types of speakers, remove dust safely, improve sound quality, and avoid common cleaning mistakes.</p>
+<div class="btns"><a class="btn b1" href="#steps">Start Cleaning Safely</a><a class="btn b2" href="#devices">Choose Your Device</a></div>
+<div class="stats"><div><b>5</b><span>Simple cleaning steps</span></div><div><b>4</b><span>Speaker types covered</span></div><div><b>14</b><span>Questions answered</span></div></div>
+</div></div>
+<section><div class="wrap"><div class="read"><h2>Why Is It Important to Clean Your Speaker?</h2><p>Speakers have small openings that allow sound to travel from internal components to the surrounding environment. Over time, these openings can collect dust, pocket lint, hair, and other tiny particles. Smartphones are particularly likely to accumulate dirt because they are frequently carried in pockets, bags, and hands.</p><p>When dust builds up around the speaker grille, it may block some of the openings and affect how sound travels. This can make audio seem quieter, muffled, or less clear. External Bluetooth speakers and home audio equipment can also collect dust that affects their appearance and, in some situations, their performance.</p><p>Regular cleaning helps maintain sound quality, keeps your equipment looking better, and reduces the buildup of dirt around sensitive components. It also gives you an opportunity to inspect your device for visible damage before a minor issue becomes more serious.</p></div></div></section>
+<section class="alt" id="signs"><div class="wrap"><div class="read"><h2>Common Signs Your Speaker Needs Cleaning</h2><p>Not every audio problem is caused by dirt, but several symptoms may indicate that your speaker needs attention.</p><p>Muffled sound is one of the most common signs. If music or phone calls sound unclear even when the volume is high, dust or lint may be blocking the speaker grille.</p><p>Another warning sign is reduced volume. You might notice that your phone or Bluetooth speaker no longer sounds as loud as it did when it was new. Visible dust around the speaker openings can also indicate that cleaning is needed.</p><p>Sometimes you may notice that one speaker sounds different from another. For example, the bottom speaker on a smartphone may sound weaker than the top speaker. Before assuming that the hardware is damaged, inspect the openings for dirt and test the device with different audio sources.</p><p>However, crackling, buzzing, or complete sound failure may indicate a hardware or software problem rather than simple dirt buildup.</p></div></div></section>
+<section id="steps"><div class="wrap"><div class="read"><h2>How to Clean My Speaker Safely at Home</h2><p>Cleaning a speaker does not require expensive equipment. A few basic tools and a gentle approach are usually enough for routine external cleaning.</p><p>Before starting, turn off your device and disconnect it from its charger or other power sources. If you are cleaning a portable Bluetooth speaker, switch it off first. Check the manufacturer's cleaning instructions, especially if the device has a water-resistance rating.</p></div><div class="grid"><div class="card"><h3>Step 1: Prepare the Cleaning Tools</h3><p>Choose tools that can remove dust without damaging delicate speaker components. A clean, soft-bristled brush is useful for removing loose particles from the grille. A dry microfiber cloth can clean the surrounding surface, while a small air blower designed for electronics may help remove loose dust.</p><p>Avoid using sharp pins, needles, toothpicks, metal tools, or abrasive materials. These objects can push dirt deeper into the speaker or damage the protective mesh.</p></div><div class="card"><h3>Step 2: Inspect the Speaker Openings</h3><p>Look closely at the speaker grille under good lighting. Identify areas where dust, lint, or other particles have collected.</p><p>Do not press against the grille or attempt to remove internal components. The goal is to clean the external surface without disturbing the speaker's internal structure.</p></div><div class="card"><h3>Step 3: Remove Loose Dust Gently</h3><p>Use a soft, dry brush and move it gently across the speaker openings. Small, controlled strokes can help lift loose particles from the surface.</p><p>Keep the pressure light and avoid forcing the brush into the holes. If particles do not come away easily, stop rather than applying more force.</p></div><div class="card"><h3>Step 4: Clean the Surrounding Area</h3><p>Use a clean microfiber cloth to wipe the device's external surface. This helps remove fingerprints, dust, and dirt that may collect around the speaker grille.</p><p>For electronic devices, avoid spraying cleaning products directly onto the speaker or surrounding openings. Moisture can enter the device and damage internal components.</p></div><div class="card"><h3>Step 5: Test the Sound</h3><p>Once the external cleaning is complete, check that the device is dry and free of loose cleaning debris. Turn it back on and play audio at a moderate volume.</p><p>Compare the sound with a familiar recording. If the audio remains muffled, the issue may involve internal dirt, software settings, or hardware damage. Consider professional inspection instead of attempting deeper cleaning.</p></div></div></div></section>
+<section class="alt" id="devices"><div class="wrap"><div class="read"><h2>How to Clean Different Types of Speakers</h2><p>Different devices have different speaker designs. A method that is appropriate for a large external speaker may not be suitable for a smartphone or laptop. Once you finish, <a href="https://example.com/">test your speaker after cleaning</a> to hear the difference.</p></div><div class="dev"><div class="card"><h3>How to Clean My Phone Speaker</h3><p>Smartphone speakers are small and delicate, so they require extra care. Dust and pocket lint can collect around the bottom speaker grille and earpiece, particularly when the phone is used frequently.</p><p>Switch off your phone and inspect the speaker openings. Use a clean, soft-bristled brush to gently remove visible surface dust. Wipe the surrounding area with a dry microfiber cloth.</p><p>Avoid pouring alcohol, water, or household cleaning solutions into the speaker openings. Do not insert needles or other sharp objects into the grille. If your phone has persistent muffled sound after external cleaning, a qualified technician can inspect it more thoroughly.</p></div><div class="card"><h3>How to Clean a Bluetooth Speaker</h3><p>Bluetooth speakers often have larger grilles than smartphones, but their cleaning requirements depend on the material and design.</p><p>Turn off the speaker and disconnect it from charging. Use a soft brush to remove loose dust from the grille and a microfiber cloth to clean the outer casing.</p><p>If the speaker has a fabric covering, follow the manufacturer's cleaning instructions. Some fabric grilles are removable, while others are permanently attached. Do not remove a grille unless the manufacturer specifically allows it.</p><p>Even if a Bluetooth speaker is advertised as water-resistant, that does not mean it should be soaked or cleaned under running water. Water resistance can also decrease as a device ages or becomes damaged.</p></div><div class="card"><h3>How to Clean Laptop Speakers</h3><p>Laptop speakers are commonly located near the keyboard, underneath the computer, or along the sides of the casing. These areas can collect dust, food particles, and other debris.</p><p>Turn off the laptop and unplug its charger. Use a soft, dry brush to remove visible dust from the external speaker openings. Clean the surrounding surface with a microfiber cloth.</p><p>Avoid spraying compressed air directly into narrow speaker openings at close range because strong airflow may push debris deeper inside. Never pour liquid cleaner onto the laptop.</p><p>If the sound remains distorted, check the audio settings and drivers before assuming that the speakers need internal cleaning.</p></div><div class="card"><h3>How to Clean TV and Home Theater Speakers</h3><p>Television and home theater speakers may have fabric grilles, plastic covers, or exposed speaker components. Their cleaning methods depend on the manufacturer's design.</p><p>Switch off and unplug the equipment before cleaning. Use a soft microfiber cloth to remove dust from the cabinet and a suitable soft brush for accessible external grilles.</p><p>For removable speaker covers, check the instruction manual before taking them off. Clean exposed surfaces gently and avoid touching delicate speaker cones or tweeters.</p><p>If your sound system includes a subwoofer, remove dust from its exterior without pressing against the driver.</p></div></div></div></section>
+<section id="table"><div class="wrap"><div class="read"><h2>Best Tools for Cleaning Speakers</h2><p>Choosing suitable cleaning tools is just as important as using the correct technique. The following table explains which tools are generally useful for routine external cleaning.</p></div><div class="tbl"><table><thead><tr><th>Cleaning Tool</th><th>Main Purpose</th><th>Recommended Use</th></tr></thead><tbody><tr><td>Soft-bristled brush</td><td>Removes loose dust</td><td>Gentle cleaning of speaker grilles</td></tr><tr><td>Microfiber cloth</td><td>Cleans external surfaces</td><td>Wiping fingerprints and dirt</td></tr><tr><td>Electronics air blower</td><td>Moves loose surface dust</td><td>Carefully removing accessible dust</td></tr><tr><td>Manufacturer-approved cleaner</td><td>Cleans compatible exterior materials</td><td>Only when instructions allow it</td></tr><tr><td>Soft cleaning brush</td><td>Removes particles from fabric surfaces</td><td>Suitable for compatible fabric grilles</td></tr></tbody></table></div><div class="read" style="margin-top:22px"><p>Always follow the manufacturer's instructions. Not every tool is suitable for every speaker, and some devices require specialized cleaning methods.</p></div></div></section>
+<section class="alt"><div class="wrap"><div class="read"><h2>Cleaning Mistakes You Should Avoid</h2><p>Many speaker problems happen because people use unsuitable cleaning methods. Being careful can prevent unnecessary repair costs.</p><ul class="tips"><li><strong>Do not use sharp objects:</strong> Needles, pins, and metal tools can damage the speaker mesh or internal components.</li><li><strong>Avoid excessive moisture:</strong> Water and liquid cleaners can enter electronic equipment and cause damage.</li><li><strong>Do not apply strong pressure:</strong> Pressing hard against the grille may deform its protective material.</li><li><strong>Avoid household vacuum cleaners:</strong> Strong suction close to delicate components may cause damage.</li><li><strong>Do not use a hair dryer:</strong> Heat can affect plastic, adhesives, and internal electronic parts.</li><li><strong>Never disassemble a device unnecessarily:</strong> Opening a phone, laptop, or speaker can damage components and affect warranty coverage.</li><li><strong>Avoid random online cleaning tricks:</strong> Methods involving liquids, sticky materials, or sharp tools may create more problems than they solve.</li></ul><p style="margin-top:22px">A gentle external cleaning method is usually the safest starting point.</p></div></div></section>
+<section><div class="wrap"><div class="read"><h2>How Often Should You Clean Your Speakers?</h2><p>Cleaning frequency depends on how often you use your devices and where you keep them. A smartphone carried in a pocket may collect dust more quickly than a home speaker kept in a clean room.</p><p>For everyday devices, checking the speaker openings regularly and cleaning visible surface dust when necessary is a sensible approach. Bluetooth speakers used outdoors may need more frequent external cleaning because they are exposed to dust and environmental particles.</p><p>Avoid cleaning too aggressively or unnecessarily. Repeated brushing, especially with excessive pressure, can wear down delicate protective materials.</p></div></div></section>
+<section class="alt"><div class="wrap"><div class="read"><h2>What If Cleaning Does Not Improve Sound Quality?</h2><p>Sometimes a speaker remains muffled even after careful cleaning. This does not necessarily mean that more cleaning is required.</p><p>The problem could be related to incorrect volume settings, an audio application, Bluetooth connectivity, outdated software, or damaged speaker components. Test another audio source and check the sound settings before attempting additional cleaning.</p><p>If the device has been exposed to water, suffered a fall, or started making unusual noises, professional inspection is recommended. Do not attempt to push tools into the speaker openings to reach hidden dirt.</p><div class="callout"><h3>Need internal cleaning?</h3><p>For expensive smartphones, laptops, televisions, and audio systems, an authorized repair center may be the best option when internal cleaning is required.</p></div></div></div></section>
+<section class="end"><div class="wrap"><div class="read"><h2>Conclusion</h2><p>If you are searching for “clean my speaker,” the most important thing to remember is that speaker cleaning should always be gentle and device-specific. Dust, lint, and dirt can collect around speaker openings and sometimes affect sound quality. A soft-bristled brush and microfiber cloth are useful for routine external cleaning, provided they are used carefully.</p><p>Whether you want to clean a smartphone speaker, Bluetooth speaker, laptop, television, or home theater system, always switch off the equipment and follow the manufacturer's instructions. Avoid sharp objects, excessive moisture, strong pressure, and unnecessary disassembly.</p><p>Regular maintenance can help keep your speakers clean and your devices looking their best. If muffled sound or distortion continues after safe external cleaning, the problem may require software troubleshooting or professional repair. Taking the right approach will help protect your equipment and maintain a better listening experience.</p></div></div></section>
+<section id="faq"><div class="wrap"><div class="read"><h2>Frequently Asked Questions (FAQs)</h2><details><summary>1. How can I clean my speaker at home?</summary><p>Turn off your device and use a clean, soft-bristled brush to gently remove loose dust from the external speaker grille. Wipe the surrounding surface with a dry microfiber cloth. Avoid liquids and sharp objects.</p></details><details><summary>2. How do I clean my phone speaker without damaging it?</summary><p>Use a soft, dry brush with gentle strokes to remove visible dust. Do not insert pins, needles, or other objects into the speaker openings. Follow your phone manufacturer's cleaning instructions.</p></details><details><summary>3. Can dust make my speaker sound quieter?</summary><p>Yes. Dust and lint can accumulate around speaker openings and interfere with sound output. Cleaning the external grille may help if surface dirt is responsible for the problem.</p></details><details><summary>4. Is it safe to use water to clean a speaker?</summary><p>Directly applying water to a speaker is generally not recommended. Moisture can enter electronic components and cause damage. Use a dry cleaning method unless the manufacturer specifically approves another method.</p></details><details><summary>5. Can I use a toothbrush to clean my speaker?</summary><p>A clean, very soft-bristled brush may be suitable for gentle external cleaning. However, avoid hard brushes and excessive pressure because they can damage the speaker grille.</p></details><details><summary>6. How do I clean my Bluetooth speaker?</summary><p>Turn it off and disconnect the charger. Use a soft brush to remove loose dust and a microfiber cloth to clean the exterior. Follow the manufacturer's instructions for fabric grilles and water-resistant models.</p></details><details><summary>7. Why does my phone speaker sound muffled after cleaning?</summary><p>The issue may be caused by remaining internal dirt, moisture, incorrect audio settings, software problems, or damaged components. Stop cleaning if the problem continues and consider professional inspection.</p></details><details><summary>8. Can compressed air clean speaker dust?</summary><p>Some electronics air blowers may help remove loose surface dust when used carefully. Avoid strong, direct airflow into small speaker openings because it may push debris deeper into the device.</p></details><details><summary>9. How often should I clean my phone speaker?</summary><p>Inspect your phone speaker regularly and remove visible surface dust when necessary. Cleaning frequency depends on your environment and how often you carry or use the device.</p></details><details><summary>10. Can I use alcohol to clean my speaker grille?</summary><p>Do not pour or spray alcohol into speaker openings. Some manufacturers permit specific cleaning products on certain exterior surfaces, but you should follow their instructions and keep liquids away from the speaker mesh.</p></details><details><summary>11. How do I clean laptop speakers safely?</summary><p>Turn off and unplug your laptop. Use a soft, dry brush to remove visible dust from accessible speaker openings and a microfiber cloth for surrounding surfaces. Avoid liquid cleaners and strong airflow.</p></details><details><summary>12. What should I do if my speaker is still dirty inside?</summary><p>Do not insert tools or attempt to remove internal components without proper experience. Contact an authorized repair center or qualified technician for safe internal cleaning.</p></details><details><summary>13. Does cleaning a speaker improve sound quality?</summary><p>Cleaning can improve sound when dust or lint is blocking the external speaker grille. However, it cannot repair damaged speaker components or solve every software and audio problem.</p></details><details><summary>14. Can I clean a water-resistant speaker with water?</summary><p>Water-resistant does not mean completely waterproof. Avoid rinsing or soaking the speaker unless its manufacturer specifically provides instructions for that cleaning method.</p></details></div></div></section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="ft">
+<div><a class="logo" href="#top">Fix My Speakers</a><p>Simple, reliable guides to help you troubleshoot audio problems and get clear sound back on every device.</p></div>
+<div><h4>Follow us</h4>
+<div class="soc">
+<a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.5c0-.7.3-1 1.1-1H17V2h-2.6C11.4 2 10 3.700 10 6.200V8H8v3.500h2V22h4V11.500h2.700L17 8h-3z"/></svg></a>
+<a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.800 3h3l-6.600 7.600L22 21h-6l-4.800-6.300L5.700 21h-3l7-8.100L2.300 3h6.200l4.300 5.700L17.800 3zm-1 16.200h1.700L7.500 4.700H5.700l11.100 14.500z"/></svg></a>
+<a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.500a4.500 4.500 0 1 1 0 9 4.500 4.500 0 0 1 0-9zm0 2a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zM17.500 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg></a>
+<a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.600 7.200a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 0 0 2.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5.200 3-5.200 3z"/></svg></a>
+<a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.500 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h3v12H3V9zm6 0h2.900v1.600c.5-.9 1.700-1.900 3.500-1.900 3.600 0 4.100 2.400 4.100 5.400V21h-3v-6c0-1.400 0-3.200-2-3.200s-2.300 1.500-2.300 3.100V21H9V9z"/></svg></a>
+</div></div>
+</div>
+<div class="copy">© 2026 Fix My Speakers. All rights reserved.</div>
+</div>
+</footer>
+</body>
+</html>
